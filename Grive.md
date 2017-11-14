@@ -38,7 +38,7 @@ El código fuente de Grive2 se lanza bajo GPLv2.
 * 8 Contribuyendo
 * 9 Lista completa de contribuyentes
 
-Caracteristicas
+# **Caracteristicas**
 Grive2 puede sincronizar dos lados entre Google Drive y el directorio local: puede descargar y cargar archivos modificados, crear directorios nuevos y mover archivos borrados a la papelera.
 
 Ejecución en seco: puede ver qué acciones desea realizar Grive2 con sus archivos sin realmente realizarlos 
@@ -47,7 +47,7 @@ Puede seleccionar un único subdirectorio para sincronizar con la opción '-s su
 la sincronización con la opción '--ignore <regexp>'. <regexp> tiene sintaxis de regexp perl y se compara con la ruta 
 relativa local dentro del directorio raíz sincronizado. Tenga en cuenta que Grivel recuerda el valor de ignorar / -s, así que llame grive -ignore '' si desea sincronizar toda la raíz después de sincronizar un único subdirectorio.
 
-Limitaciones
+**# Limitaciones**
 
 Las siguientes características no están planificadas para ser compatibles en el futuro cercano. 
 La razón principal es que Google Drive admite muchas más características que un sistema de archivos local. 
@@ -71,12 +71,12 @@ Descarga de documentos de Google
 Esta característica no está implementada actualmente. Si la demanda es lo suficientemente grande, puede implementarse 
 más tarde. Los parches son bienvenidos
 
-Instalación
+**# Instalación**
 
 Las siguientes son instrucciones para compilar desde la última fuente de «rama principal» y ejecutar `grive` en 
 Debian / Ubuntu / Linux Mint.
 
-Obtener dependencias
+## **Obtener dependencias**
 
 Necesita obtener las bibliotecas de dependencia junto con sus paquetes de desarrollo (-dev o -devel): 
 yajl 2.x
@@ -104,18 +104,18 @@ FreeBSD:
 pkg install git cmake boost-libs yajl libgcrypt pkgconf cppunit libbfd
 
 
-Desarrollar el paquete Debian
+**## Desarrollar el paquete Debian**
 
 El repositorio de origen ya contiene scripts de empaquetado de Debian.
 
 Entonces, para construir el paquete Debian, instale dpkg-dev y ejecute dpkg-buildpackage -j4 
 en el directorio fuente. * El paquete .deb se generará en el directorio principal. 
 
-Descargar fuentes
+## **Descargar fuentes**
 Cualquiera de las compras con git: git clone https://github.com/vitalif/grive2
 O descargue un archivo ZIP y descomprímalo en algún directorio. 
 
-CMake
+## **CMake**
 
 Ahora que se encuentra en el subdirectorio "grive2" del código fuente 
 (después de 'cd / path / to / yourGriveSourceCodeDir / grive2'), en el indicador escriba: 
@@ -128,7 +128,7 @@ cmake ..
 * Debería obtener un mensaje de éxito como: "- Los archivos de compilación se escribieron en: / your / dir"
 * No lo ejecute con sudo: el acceso a la raíz no es necesario para la construcción
 
-Construir e instalar
+## **Construir e instalar**
 
 En el prompt escriba: 
 make -j4
@@ -140,7 +140,7 @@ A continuación, instálelo en el directorio binario del sistema (/ usr / local 
 
 sudo make install
 
-Actualizaciones
+## **Actualizaciones**
 
 Para las actualizaciones posteriores, ejecutará `git pull` para obtener la última fuente y luego simplemente 
 reconstruirla y volver a instalarla: 
@@ -157,9 +157,9 @@ sudo make install
 Tenga en cuenta que puede haber un retraso en la actualización del archivo (botón ZIP en la parte inferior derecha) 
 en http://github.com/vitalif/grive2/ , y puede que no tenga la última información. Tirando de git asegura lo último.
 
-Uso
+# **Uso**
 
-Apoyo
+## **Apoyo**
 
 Dado que grive aún es «beta» o «alfa», será mejor que conserves una copia de seguridad de tu directorio de google.
 Primer intento
@@ -174,7 +174,7 @@ grive -a
 Visite la URL que aparece, luego publique el código de autenticación dado (debe haber iniciado sesión en Google). 
 Deberías recibir algunos mensajes que incluyen «Sincronización de archivos» ... ahora estás en ejecución.
 
-Sincronizaciones
+## **Sincronizaciones**
 
 Para sincronizar, debe ejecutar el programa manualmente (todavía no hay "vigilancia en tiempo real"). 
 Cuando se le solicite, escriba: 
@@ -214,7 +214,7 @@ Puede configurar un trabajo cron, si desea que esto se haga de forma regular.
 ###########################################################################################################################
 
 
-Informar errores
+# **Informar errores**
 
 Si obtiene algún tipo de "bloqueo" (conjunto de mensajes de error en la pantalla), 
 ejecute grive con las siguientes opciones: 
@@ -227,11 +227,11 @@ tokens de autenticación y contenido de archivos, así que edítelos antes de en
 Luego crea un problema en github: https://github.com/vitalif/grive2/issues/new y adjunta estos archivos. 
 
 ###########################################################################################################################
-QUE HACER
+## **QUE HACER**
 (Tal vez) Implementar «modo daemon» para la sincronización continua sin ejecutar grive muchas veces 
 ###########################################################################################################################
 
-Historial de versiones
+# **Historial de versiones**
 
 Grive2 v0.5 (inédito)
 
@@ -292,7 +292,7 @@ Nuevas características:
 # 87: soporte para revisiones
 # 86: sincronización parcial (contribuido por justin en tierramedia.com) que no es sincronización parcial, eso es solo soporte para especificar la ruta local en la línea de comando 
 
-Contribuyendo
+# **Contribuyendo**
 
 Envíe solicitudes para contribuir aquí: https://github.com/vitalif/grive2/ 
 
